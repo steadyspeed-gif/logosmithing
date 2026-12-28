@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logosmithing — Parody Logo Remixes</title>
+  <meta name="description" content="Wordsmithing, but for corporate logos. An independent parody and humor gallery." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f172a;
+      --badge-bg: #fef3c7;
+      --badge-text: #92400e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-left: 20px;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    /* Parody Notice Banner */
+    .notice-banner {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid #fde68a;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 28px 0 36px;
+      font-size: 0.9rem;
+    }
+
+    .notice-banner strong {
+      font-weight: 700;
+    }
+
+    /* Gallery Grid */
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 56px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-image {
+      background: #ffffff;
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid var(--border);
+      padding: 24px;
+    }
+
+    .card-image img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .placeholder-logo {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #0b2e66;
+    }
+
+    .placeholder-sub {
+      display: block;
+      height: 5px;
+      width: 65%;
+      background: repeating-linear-gradient(
+        to right,
+        #facc15 0,
+        #facc15 16px,
+        transparent 16px,
+        transparent 22px
+      );
+      margin: 6px auto 0;
+    }
+
+    .card-body {
+      padding: 18px 20px;
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: #f1f5f9;
+      color: var(--muted);
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .card-caption {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* About & Footer */
+    .about-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 48px;
+    }
+
+    .about-section p {
+      color: var(--muted);
+      margin-top: 10px;
+      max-width: 68ch;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--text);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <div>
+        <a href="/" class="brand">LOGOSMITHING</a>
+        <div class="tagline">Wordsmithing, but for corporate logos.</div>
+      </div>
+      <nav>
+        <a href="#gallery">Remixes</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Prominent, neutral parody disclaimer -->
+    <div class="notice-banner" role="note">
+      <strong>Parody Notice:</strong> Logosmithing is an independent parody and humor project. All remixed logos are satirical works not affiliated with, endorsed by, or sponsored by the original companies. Original trademarks belong to their respective owners.
+    </div>
+
+    <!-- Remix Gallery -->
+    <section id="gallery">
+      <h2 class="section-title">Featured Remixes</h2>
+      <div class="gallery">
+
+        <!-- Card 1: CarlitoMax -->
+        <article class="card">
+          <div class="card-image">
+            <!-- Replace the div below with <img src="images/carlitomax.png" alt="CarlitoMax parody logo" /> -->
+            <div>
+              <span class="placeholder-logo">CARLITO<span style="font-weight:600; text-transform:lowercase;">max</span></span>
+              <span class="placeholder-sub"></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Parody Remix</span>
+            <h3 class="card-title">CarlitoMax</h3>
+            <p class="card-caption">The way car buying got personal.</p>
+          </div>
+        </article>
+
+        <!-- Card 2: Template Slot -->
+        <article class="card">
+          <div class="card-image">
+            <span style="color:#94a3b8; font-weight:600; font-size:0.95rem;">Drop your next remix image here</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Coming Soon</span>
+            <h3 class="card-title">Remix #2</h3>
+            <p class="card-caption">A short, punchy joke tagline goes here.</p>
+          </div>
+        </article>
+
+        <!-- Card 3: Template Slot -->
+        <article class="card">
+          <div class="card-image">
+            <span style="color:#94a3b8; font-weight:600; font-size:0.95rem;">Drop your next remix image here</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Coming Soon</span>
+            <h3 class="card-title">Remix #3</h3>
+            <p class="card-caption">A short, punchy joke tagline goes here.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <h2 class="section-title" style="margin-bottom: 6px;">About Logosmithing</h2>
+      <p>
+        Words get remixed all the time—puns, portmanteaus, and clever flips. Logosmithing applies that exact same idea to visual identity. Every piece here is an original satirical redesign meant strictly for laughs, commentary, and entertainment.
+      </p>
+      <p id="contact">
+        <strong>Takedown &amp; Contact:</strong> Spot an error or submitting a brand-owner removal request? Email <a href="mailto:hello@logosmithing.com">hello@logosmithing.com</a> and we will review it promptly.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Logosmithing. Independent parody project &mdash; not affiliated with any depicted brand.
+    </div>
+  </footer>
+
+</body>
+</html>
